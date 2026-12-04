@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Susan Segura | Front-End Developer</title>
+    <meta
+      name="description"
+      content="Explore Susan Segura’s front-end projects, from playful JavaScript apps to responsive client websites and React interfaces."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="#home" aria-label="Susan Segura, back to home">
+        <span aria-hidden="true">SS</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-controls="primary-nav"
+        aria-expanded="false"
+      >
+        <span aria-hidden="true">☰</span>
+      </button>
+
+      <nav id="primary-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="home">
+        <div class="home-copy">
+          <h1>Susan Segura</h1>
+          <p>
+            I’m a front-end developer who builds responsive websites and web
+            apps. I enjoy turning ideas into clear, useful interfaces—with a
+            little personality along the way.
+          </p>
+          <a href="#projects">Explore my projects</a>
+        </div>
+        <div class="cat-companion">
+          <button
+            id="cat-toggle"
+            type="button"
+            aria-controls="cat-message"
+            aria-expanded="false"
+          >
+            <img
+              src="assets/himalayan-cat.png"
+              alt="Illustration of a fluffy Himalayan cat"
+            />
+            <span>Meet my quest companion ✨</span>
+          </button>
+          <p id="cat-message" hidden>
+            Purr! Choose a level and explore Susan’s work ✨
+          </p>
+        </div>
+      </section>
+      <section id="projects">
+        <p class="section-kicker">Select a level</p>
+        <h2>Projects</h2>
+        <p>
+          A selection of websites and apps I’ve built and contributed to, from
+          personal projects to client work.
+        </p>
+        <nav aria-label="Project levels">
+          <a href="#focus-quest">Level 01 · Focus Quest Arcade</a>
+          <a href="#janway">Level 02 · JanWay App</a>
+          <a href="#joe-does-solar">Level 03 · Joe Does Solar</a>
+          <a href="#maxificient">Level 04 · Maxificient</a>
+        </nav>
+        <article id="focus-quest">
+          <p class="level-label">LEVEL 01 / VANILLA JAVASCRIPT</p>
+          <h3>Focus Quest Arcade</h3>
+          <img
+            class="focus-preview"
+            src="assets/focus-quest-preview.png"
+            alt="Screenshot of the Focus Quest Arcade interface."
+          />
+          <p>
+            A small productivity app that turns tasks into quests. You can set a
+            quest, use a focus timer, and earn stars as you complete tasks. Your
+            progress is saved in the browser.
+          </p>
+          <p>Technologies: HTML, CSS, JavaScript</p>
+          <button
+            type="button"
+            id="focus-notes-toggle"
+            aria-controls="focus-notes"
+            aria-expanded="false"
+          >
+            View build notes
+          </button>
+          <div id="focus-notes" hidden>
+            <h4>Behind the build</h4>
+            <p>
+              I built the focus timer around a planned finish time so it stays
+              accurate even when the browser delays an interval. I used
+              localStorage to restore the active quest, earned stars, and
+              completed quests after a refresh.
+            </p>
+          </div>
+          <p>
+            Links:
+            <a
+              href="https://susansc.github.io/focus-quest-arcade/"
+              target="_blank"
+              >Live demo</a
+            >
+            ·
+            <a
+              href="https://github.com/SusanSC/focus-quest-arcade"
+              target="_blank"
+              >Source code</a
+            >
+          </p>
+        </article>
+        <article id="janway">
+          <p class="level-label">LEVEL 02 / REACT APPLICATION</p>
+          <h3>JanWay App</h3>
+          <a class="preview-link" href="assets/janway-app-preview.png"
+            ><img
+              src="assets/janway-app-preview.png"
+              alt="JanWay Beacon and Location Management screen showing search, actions, and a table of beacon locations."
+            />
+            <span>View full screenshot</span>
+          </a>
+          <p>
+            JanWay is a React dashboard for organizations and facilities to
+            monitor connected devices and manage users, facilities, and beacon
+            locations. I contributed to its front end, developing interface
+            features and API-connected views as part of a team.
+          </p>
+          <p>Technologies: React, JavaScript, Redux, Axios, Tailwind CSS</p>
+        </article>
+        <article id="joe-does-solar">
+          <p class="level-label">LEVEL 03 / CLIENT WEBSITE</p>
+          <h3>Joe Does Solar</h3>
+          <img
+            src="assets/joe-does-solar-preview.png"
+            alt="Joe Does Solar landing page showing the contract review offer and booking button."
+          />
+          <p>
+            I built a responsive landing page for a solar contract review
+            service. It explains the service, highlights credentials and
+            customer reviews, and guides homeowners toward booking a
+            consultation. I organized it into reusable React components and
+            added subtle motion throughout.
+          </p>
+          <p>Technologies: React, Vite, Tailwind CSS, Framer Motion</p>
+          <p>
+            Links:
+            <a href="https://www.joedoessolar.com/offer/" target="_blank"
+              >Live demo</a
+            >
+            ·
+            <a
+              href="https://github.com/SusanSC/joe-does-solar-landing"
+              target="_blank"
+              >Source code</a
+            >
+          </p>
+        </article>
+        <article id="maxificient">
+          <p class="level-label">LEVEL 04 / STATIC WEBSITE</p>
+          <h3>Maxificient</h3>
+          <img
+            src="assets/maxificient-preview.png"
+            alt="Maxificient homepage showing its AI talent and advisory services."
+          />
+          <p>
+            I designed and built a responsive website for an AI talent and
+            advisory company. It introduces their services and helps visitors
+            find the information they need and get in touch.
+          </p>
+          <p>Technologies: HTML, CSS, JavaScript</p>
+          <p>
+            Links:
+            <a href="https://www.maxificient.com/site/" target="_blank"
+              >Live demo</a
+            >
+            ·
+            <a
+              href="https://github.com/SusanSC/maxificient-site"
+              target="_blank"
+              >Source code</a
+            >
+          </p>
+        </article>
+      </section>
+      <section id="about">
+        <div class="about-panel">
+          <p class="section-kicker">Character info</p>
+          <h2>About</h2>
+          <div class="about-intro">
+            <div class="about-copy">
+              <p>
+                I’m Susan, a front-end developer with experience building
+                websites and React applications for clients. I enjoy working
+                from the first design idea through to the finished interface.
+                Before front-end development, I worked in database
+                administration and incident management, where I learned to solve
+                problems carefully and communicate clearly.
+              </p>
+              <p>
+                Outside of code, I’m drawn to video games, anime, and playful
+                visual design.
+              </p>
+
+              <a
+                href="https://drive.google.com/file/d/1l17UQ9FQJAiXOpqsHLPrehX7_eLzp2uG/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View my résumé
+              </a>
+            </div>
+
+            <img
+              src="assets/about-illustration.png"
+              alt=""
+              width="230"
+              height="230"
+            />
+          </div>
+          <h3>Toolkit</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Tailwind CSS</li>
+            <li>Figma</li>
+            <li>REST APIs</li>
+            <li>Git/GitHub</li>
+            <li>Jest / React Testing Library</li>
+          </ul>
+        </div>
+      </section>
+      <section id="contact">
+        <p class="section-kicker">Next quest</p>
+        <h2>Contact</h2>
+        <p>
+          Have a project in mind or want to talk about front-end development?
+          I’d love to hear from you.
+        </p>
+        <ul>
+          <li>
+            <a
+              class="contact-primary"
+              href="mailto:susan.seguracastro@gmail.com"
+              >Send email</a
+            >
+          </li>
+          <li>
+            <button type="button" id="copy-email">Copy email</button>
+          </li>
+          <li>
+            <a href="https://github.com/SusanSC" target="_blank">GitHub</a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/susan-segura-castro/"
+              target="_blank"
+              >LinkedIn</a
+            >
+          </li>
+        </ul>
+        <p id="copy-email-status" role="status"></p>
+      </section>
+    </main>
+    <footer>
+      <p>© <span id="year"></span> Susan Segura</p>
+      <a href="#home">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
